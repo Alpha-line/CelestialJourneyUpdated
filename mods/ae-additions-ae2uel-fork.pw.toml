@@ -1,0 +1,8 @@
+name = "AE Additions (AE2UEL fork)"
+filename = "AEAdditions-1.12.2-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zeng-github01/AE-Additions-1.12.2-AE2-Extend-Life/releases/download/1.4.1/AEAdditions-1.12.2-1.4.1.jar"
+hash-format = "sha1"
+hash = "1fe9eb346532f4adbd8b63aa173d4be25ecba0ea"

@@ -1,0 +1,13 @@
+name = "Simple Sponge"
+filename = "SimpleSponge-1.12.2-3.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b80372bcc00a4bd494e18d2bacc1d1cc2a783195"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4738056
+project-id = 269141

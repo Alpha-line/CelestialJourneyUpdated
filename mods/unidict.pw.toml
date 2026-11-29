@@ -1,0 +1,13 @@
+name = "UniDict"
+filename = "UniDict-1.12.2-2.9.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8371b20ebe6afa0a11e7fd8b3932921e29a33352"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3065390
+project-id = 244258

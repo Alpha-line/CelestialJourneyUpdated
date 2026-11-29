@@ -1,0 +1,13 @@
+name = "PackagedAuto"
+filename = "PackagedAuto-1.12.2-1.0.3.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "989b4b59734ffe7da4ac6a118b476fdaec554de1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2977147
+project-id = 308380

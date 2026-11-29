@@ -1,0 +1,13 @@
+name = "Rough Mobs 2"
+filename = "roughmobs2-1.12.2_2.0.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7af6365564013b263d6234448ec2644528fa4408"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2706899
+project-id = 295807

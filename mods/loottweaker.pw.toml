@@ -1,0 +1,13 @@
+name = "LootTweaker"
+filename = "LootTweaker-0.2.0+MC1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0564df8e74b50354a273f19ef6ad8ed94a9a15c0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2988990
+project-id = 255257

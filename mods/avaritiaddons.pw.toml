@@ -1,0 +1,13 @@
+name = "Avaritiaddons"
+filename = "Avaritiaddons-1.12.2-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2d411e1041019202526274ddf4bc5cd5faafb554"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3065384
+project-id = 248873
