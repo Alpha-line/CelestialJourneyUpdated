@@ -5085,8 +5085,8 @@ hash = "7271780f60487d7e9b68cf6542ce17ff9f4f4819781edcd4879c6287de4ecac9"
 metafile = true
 
 [[files]]
-file = "mods/ae2uel-mousetweaks-fix-1.1.0.jar"
-hash = "4c469c5ee21486d33f41fa0925d62216e97fb0e5b751243d8427fb0d7aa6d53c"
+file = "mods/ae2uel-mousetweaks-fix-1.1.1.jar"
+hash = "00f147147e33140fa8e8b38f8c92c124192969ac6dad713300284308a30bd4a1"
 
 [[files]]
 file = "mods/ae2wtlib.pw.toml"
