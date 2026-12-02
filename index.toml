@@ -7141,7 +7141,7 @@ hash = "0404198387b59b79c579c2a24a864c397a31f1f15d7d8713c85b600c29210154"
 
 [[files]]
 file = "scripts/SimplyJetpacks.zs"
-hash = "8c73140ca5fb4eedc9d0378302366dafd5a7dcb04c20543226b2b5793f7d6a8e"
+hash = "b674f41632f08da15df4f055e04094fca7c4b2edf055d745c795163bb1fefd48"
 
 [[files]]
 file = "scripts/Splicer.zs"

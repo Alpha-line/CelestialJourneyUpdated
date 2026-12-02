@@ -87,3 +87,7 @@ recipes.addShaped("SimplyJetpacks Vibrant Thruster", <simplyjetpacks:metaitemmod
         [<ore:ingotVibrantAlloy>,<enderio:item_basic_capacitor:2>,<ore:ingotVibrantAlloy>],
         [<enderio:item_power_conduit:2>,<ore:ingotRedstoneAlloy>,<enderio:item_power_conduit:2>], 
         [<industrialforegoing:material_stonework_factory>,<ore:itemMachineChassi>,<industrialforegoing:material_stonework_factory>]]);
+
+
+// Flight Control Unit (recette Soul Binder reenregistree via EnderTweaker, Ender IO 5.3 rejette l IMC de Simply Jetpacks)
+mods.enderio.SoulBinder.addRecipe(<simplyjetpacks:metaitemmods:6>, <simplyjetpacks:metaitemmods:5>, ["minecraft:bat"], 75000, 8);
