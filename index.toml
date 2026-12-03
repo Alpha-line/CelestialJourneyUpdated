@@ -4990,7 +4990,7 @@ hash = "7d21ab1a393434ac190e818a1df802a6a7d474d5d949a5d24ab7ce87d5284402"
 
 [[files]]
 file = "config/theoneprobe.cfg"
-hash = "8942fdedf3bdab9d81952325be167c4ded81bd26adbe2bb776b9e70f470d81af"
+hash = "55fc6c2cb941b8c3df908c518e38c07859c913e8e96bf92948ee63b1f4b1551f"
 
 [[files]]
 file = "config/toastcontrol.cfg"
@@ -5680,6 +5680,11 @@ metafile = true
 [[files]]
 file = "mods/questbook-3.1.1-1.12.jar"
 hash = "294fa190ff641bacb2b157a99c4714c3d2dfbc7dbd9f615cdbdd31a25afbe016"
+
+[[files]]
+file = "mods/quick-leaf-decay.pw.toml"
+hash = "39b626552a282e086380b98d1000b3c6514beeea0b488dc8f29f66a7cf80477b"
+metafile = true
 
 [[files]]
 file = "mods/reauth.pw.toml"
@@ -7005,7 +7010,7 @@ hash = "c12f496c8ded799b935ad6b7fffa952c87aac8366385afa6cabbaf9f37bdc769"
 
 [[files]]
 file = "scripts/BloodMagic.zs"
-hash = "85886f365691f9c43a4949da6be8c7e4cceb554b37522290be424647f23081a3"
+hash = "d52cd9b7d358002df8ab60529c9cbb0989231ac6a30fc4519a3413531ba52c47"
 
 [[files]]
 file = "scripts/Botania.zs"

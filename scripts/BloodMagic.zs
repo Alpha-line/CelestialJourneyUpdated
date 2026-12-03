@@ -7,20 +7,46 @@ import mods.bloodmagic.AlchemyArray;
 import mods.thaumcraft.Infusion;
 import mods.bloodmagic.TartaricForge;
 
+// Blood Orbs : chaque variable accepte le tier indique et tous les tiers superieurs.
+// Utile uniquement pour la table de craft : la Tartaric Forge le fait deja d'elle-meme
+// (et n'accepte pas les ingredients combines avec |).
+val orbWeakPlus =
+    <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:weak"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:archmage"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:transcendent"});
+val orbApprenticePlus =
+    <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:archmage"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:transcendent"});
+val orbMagicianPlus =
+    <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:archmage"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:transcendent"});
+val orbMasterPlus =
+    <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:archmage"})
+    | <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:transcendent"});
+
 // Acceleration Rune
 recipes.remove(<bloodmagic:blood_rune:9>);
 recipes.addShaped("Blood Magic Acceleration Rune", <bloodmagic:blood_rune:9>,
     [
         [<tconstruct:casting:1>,<bloodmagic:slate:4>,<tconstruct:casting:1>],
         [<ore:ingotEnergeticAlloy>,<bloodmagic:blood_rune:1>,<ore:ingotEnergeticAlloy>], 
-        [<tconstruct:casting:1>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<tconstruct:casting:1>]]);
+        [<tconstruct:casting:1>,orbMasterPlus,<tconstruct:casting:1>]]);
 
 // Alchemy Table
 recipes.remove(<bloodmagic:alchemy_table>);
 recipes.addShaped("Alchemy Table", <bloodmagic:alchemy_table>,
     [
         [<minecraft:nether_wart>,<minecraft:brewing_stand>,<minecraft:nether_wart>],
-        [<ore:blockDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<ore:blockDarkSteel>], 
+        [<ore:blockDarkSteel>,orbApprenticePlus,<ore:blockDarkSteel>], 
         [<ore:blockRedstoneAlloy>,<ore:blockRedstoneAlloy>,<ore:blockRedstoneAlloy>]]);
 
 // Blank Slate
@@ -146,7 +172,7 @@ recipes.remove(<bloodmagic:ritual_controller:1>);
 recipes.addShaped("Blood Magic Imperfect Ritual Stone", <bloodmagic:ritual_controller:1>,
     [
         [<ore:ingotRedstoneAlloy>,<bloodmagic:slate:1>,<ore:ingotRedstoneAlloy>],
-        [<ore:blockSignalum>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<ore:blockSignalum>], 
+        [<ore:blockSignalum>,orbApprenticePlus,<ore:blockSignalum>], 
         [<ore:ingotRedstoneAlloy>,<bloodmagic:slate:1>,<ore:ingotRedstoneAlloy>]]);
 
 // Incense Altar
@@ -170,7 +196,7 @@ recipes.remove(<bloodmagic:lava_crystal>);
 recipes.addShaped("Blood Magic Lava Crystal", <bloodmagic:lava_crystal>,
     [
         [<minecraft:lava_bucket>,<ore:blockEnergeticAlloy>,<forge:bucketfilled>.withTag({FluidName: "fire_water", Amount: 1000})],
-        [<minecraft:lava_bucket>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<forge:bucketfilled>.withTag({FluidName: "fire_water", Amount: 1000})], 
+        [<minecraft:lava_bucket>,orbApprenticePlus,<forge:bucketfilled>.withTag({FluidName: "fire_water", Amount: 1000})], 
         [<minecraft:lava_bucket>,<ore:blockEnergeticAlloy>,<forge:bucketfilled>.withTag({FluidName: "fire_water", Amount: 1000})]]);
 
 // Master Ritual Stone
@@ -178,7 +204,7 @@ recipes.remove(<bloodmagic:ritual_controller>);
 recipes.addShaped("Blood Magic Master Ritual Stone", <bloodmagic:ritual_controller>,
     [
         [<ore:blockDarkSteel>,<bloodmagic:ritual_stone>,<ore:blockDarkSteel>],
-        [<bloodmagic:ritual_stone>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<bloodmagic:ritual_stone>], 
+        [<bloodmagic:ritual_stone>,orbMagicianPlus,<bloodmagic:ritual_stone>], 
         [<ore:blockDarkSteel>,<bloodmagic:ritual_stone>,<ore:blockDarkSteel>]]);
 
 // Reinforced Slate
@@ -214,7 +240,7 @@ recipes.remove(<bloodmagic:ritual_stone>);
 recipes.addShaped("Blood Magic Ritual Stone", <bloodmagic:ritual_stone> * 2, 
     [
         [<ore:blockDarkSteel>,<bloodmagic:slate:1>,<ore:blockDarkSteel>],
-        [<bloodmagic:slate:1>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<bloodmagic:slate:1>], 
+        [<bloodmagic:slate:1>,orbApprenticePlus,<bloodmagic:slate:1>], 
         [<ore:blockDarkSteel>,<bloodmagic:slate:1>,<ore:blockDarkSteel>]]);
 
 // Rudimentary Snare
@@ -257,7 +283,7 @@ mods.bloodmagic.BloodAltar.addRecipe(<bloodmagic:blood_orb>.withTag({orb: "blood
 recipes.addShaped("Blood Magic Weak Blood Shard", <bloodmagic:blood_shard> * 8,
     [
         [<bloodmagic:blood_shard>,<bloodmagic:slate:2>,<bloodmagic:blood_shard>],
-        [<bloodmagic:slate:2>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<bloodmagic:slate:2>], 
+        [<bloodmagic:slate:2>,orbMasterPlus,<bloodmagic:slate:2>], 
         [<bloodmagic:blood_shard>,<bloodmagic:slate:2>,<bloodmagic:blood_shard>]]);
 
 ///////// Reagents /////////
@@ -373,28 +399,28 @@ recipes.addShaped("ContentTweaker Projectile Base", <contenttweaker:projectile_b
     [
         [<contenttweaker:vitriol>,<bloodmagic:decorative_brick>,<contenttweaker:vitriol>],
         [<divinerpg:eden_arrow>,<contenttweaker:empty_base>,<divinerpg:eden_arrow>], 
-        [<contenttweaker:vitriol>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<contenttweaker:vitriol>]]);
+        [<contenttweaker:vitriol>,orbApprenticePlus,<contenttweaker:vitriol>]]);
 
 // Fire Base
 recipes.addShaped("Fire Base", <contenttweaker:fire_base>,
    [
         [<contenttweaker:ambustio>,<divinerpg:red_diamond_chunk>,<contenttweaker:ambustio>],
         [<projectred-core:resource_item:320>,<contenttweaker:empty_base>,<projectred-core:resource_item:320>], 
-        [<contenttweaker:ambustio>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:ambustio>]]);
+        [<contenttweaker:ambustio>,orbMagicianPlus,<contenttweaker:ambustio>]]);
 		
 // Defensive Base
 recipes.addShaped("Defensive Base", <contenttweaker:defensive_base>,
     [
         [<contenttweaker:defensio>,<divinerpg:red_diamond_chunk>,<contenttweaker:defensio>],
         [<ore:ingotEnergeticAlloy>,<contenttweaker:empty_base>,<ore:ingotEnergeticAlloy>], 
-        [<contenttweaker:defensio>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:defensio>]]);
+        [<contenttweaker:defensio>,orbMagicianPlus,<contenttweaker:defensio>]]);
 
 // Icy Base
 recipes.addShaped("Icy Base", <contenttweaker:icy_base>,
     [
         [<contenttweaker:glacialis>,<divinerpg:blue_diamond_chunk>,<contenttweaker:glacialis>],
         [<projectred-core:resource_item:342>,<contenttweaker:empty_base>,<projectred-core:resource_item:342>], 
-        [<contenttweaker:glacialis>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:glacialis>]]);
+        [<contenttweaker:glacialis>,orbMagicianPlus,<contenttweaker:glacialis>]]);
 		
 // Empty Socket
 recipes.addShaped("ContentTweaker Empty Socket", <contenttweaker:empty_socket>,
@@ -427,35 +453,35 @@ recipes.addShaped("Sunny Base", <contenttweaker:sunny_base>,
     [
         [<contenttweaker:solis>,<divinerpg:eden_chunk>,<contenttweaker:solis>],
         [<bloodmagic:decorative_brick>,<contenttweaker:empty_base>,<bloodmagic:decorative_brick>], 
-        [<contenttweaker:solis>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:solis>]]);
+        [<contenttweaker:solis>,orbMagicianPlus,<contenttweaker:solis>]]);
 
 // Windy Base
 recipes.addShaped("Windy Base", <contenttweaker:windy_base>,
     [
         [<contenttweaker:aeris>,<divinerpg:green_diamond_chunk>,<contenttweaker:aeris>],
         [<projectred-core:resource_item:341>,<contenttweaker:empty_base>,<projectred-core:resource_item:341>], 
-        [<contenttweaker:aeris>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:aeris>]]);
+        [<contenttweaker:aeris>,orbMagicianPlus,<contenttweaker:aeris>]]);
 
 // Power Base
 recipes.addShaped("Power Base", <contenttweaker:power_base>,
     [
         [<contenttweaker:potestas>,<bloodmagic:decorative_brick>,<contenttweaker:potestas>],
         [<enderio:item_material:39>,<contenttweaker:empty_base>,<enderio:item_material:39>], 
-        [<contenttweaker:potestas>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<contenttweaker:potestas>]]);
+        [<contenttweaker:potestas>,orbMasterPlus,<contenttweaker:potestas>]]);
 
 // Earthern Base
 recipes.addShaped("Earthern Base", <contenttweaker:earthern_base>,
 	[
         [<contenttweaker:terrestris>,<divinerpg:yellow_diamond_chunk>,<contenttweaker:terrestris>],
         [<projectred-core:resource_item:301>,<contenttweaker:empty_base>,<projectred-core:resource_item:301>], 
-        [<contenttweaker:terrestris>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<contenttweaker:terrestris>]]);
+        [<contenttweaker:terrestris>,orbMagicianPlus,<contenttweaker:terrestris>]]);
 
 // Tool Base
 recipes.addShaped("Tool Base", <contenttweaker:tool_base>,
     [
         [<contenttweaker:terrestris>,<bloodmagic:decorative_brick>,<contenttweaker:terrestris>],
         [<ore:ingotSoularium>,<contenttweaker:empty_base>,<ore:ingotSoularium>], 
-        [<contenttweaker:terrestris>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<contenttweaker:terrestris>]]);
+        [<contenttweaker:terrestris>,orbMasterPlus,<contenttweaker:terrestris>]]);
 
 		
 // Demon Gem
@@ -484,7 +510,7 @@ recipes.remove(<bloodmagic:blood_rune>);
 recipes.addShaped("Blood Magic Blank Rune", <bloodmagic:blood_rune>,
     [
         [<ore:ingotDarkSteel>,<ore:ingotDarkSteel>,<ore:ingotDarkSteel>],
-        [<bloodmagic:slate>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:weak"}),<bloodmagic:slate>], 
+        [<bloodmagic:slate>,orbWeakPlus,<bloodmagic:slate>], 
         [<ore:ingotDarkSteel>,<ore:ingotDarkSteel>,<ore:ingotDarkSteel>]]);
 
 // Bloodgem Block
@@ -507,7 +533,7 @@ recipes.addShaped("Blood Magic Rune of Capacity", <bloodmagic:blood_rune:6>,
     [
         [<ore:ingotDarkSteel>,<tconstruct:casting:1>,<ore:ingotDarkSteel>],
         [<tconstruct:casting:1>,<bloodmagic:blood_rune>,<tconstruct:casting:1>], 
-        [<ore:ingotDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:magician"}),<ore:ingotDarkSteel>]]);
+        [<ore:ingotDarkSteel>,orbMagicianPlus,<ore:ingotDarkSteel>]]);
 
 // Rune of Augmented Capacity
 recipes.remove(<bloodmagic:blood_rune:7>);
@@ -515,7 +541,7 @@ recipes.addShaped("Blood Magic Rune of Augmented Capacity", <bloodmagic:blood_ru
     [
         [<ore:blockDarkSteel>,<bloodmagic:slate:3>,<ore:blockDarkSteel>],
         [<tconstruct:casting:1>,<bloodmagic:blood_rune:6>,<tconstruct:casting:1>], 
-        [<ore:blockDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<ore:blockDarkSteel>]]);
+        [<ore:blockDarkSteel>,orbMasterPlus,<ore:blockDarkSteel>]]);
 
 // Rune of Sacrifice
 recipes.remove(<bloodmagic:blood_rune:3>);
@@ -523,7 +549,7 @@ recipes.addShaped("Blood Magic Rune of Sacrifice", <bloodmagic:blood_rune:3>,
     [
         [<ore:ingotDarkSteel>,<bloodmagic:slate:1>,<ore:ingotDarkSteel>],
         [<ore:ingotEnergeticAlloy>,<bloodmagic:blood_rune>,<ore:ingotEnergeticAlloy>], 
-        [<ore:ingotDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<ore:ingotDarkSteel>]]);
+        [<ore:ingotDarkSteel>,orbApprenticePlus,<ore:ingotDarkSteel>]]);
 
 // Rune of Self Sacrifice
 recipes.remove(<bloodmagic:blood_rune:4>);
@@ -531,12 +557,12 @@ recipes.addShaped("Blood Magic Rune of Self Sacrifice", <bloodmagic:blood_rune:4
     [
         [<ore:ingotDarkSteel>,<bloodmagic:slate:1>,<ore:ingotDarkSteel>],
         [<minecraft:glowstone>,<bloodmagic:blood_rune>,<minecraft:glowstone>], 
-        [<ore:ingotDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:apprentice"}),<ore:ingotDarkSteel>]]);
+        [<ore:ingotDarkSteel>,orbApprenticePlus,<ore:ingotDarkSteel>]]);
 		
 // Rune of the Orb
 recipes.remove(<bloodmagic:blood_rune:8>);
 recipes.addShaped("Blood Magic Rune of the Orb", <bloodmagic:blood_rune:8>,
     [
-        [<ore:ingotDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<ore:ingotDarkSteel>],
-        [<bloodmagic:slate:3>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<bloodmagic:slate:3>], 
-        [<ore:ingotDarkSteel>,<bloodmagic:blood_orb>.withTag({orb: "bloodmagic:master"}),<ore:ingotDarkSteel>]]);
+        [<ore:ingotDarkSteel>,orbMasterPlus,<ore:ingotDarkSteel>],
+        [<bloodmagic:slate:3>,orbMasterPlus,<bloodmagic:slate:3>], 
+        [<ore:ingotDarkSteel>,orbMasterPlus,<ore:ingotDarkSteel>]]);
