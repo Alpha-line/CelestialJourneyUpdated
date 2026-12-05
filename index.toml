@@ -54,7 +54,7 @@ hash = "06b60b0387fa0f76888e590e5310bff02685e8cb600ff3b0aadc6151f98f374c"
 
 [[files]]
 file = "config/BiomeTweaker/iceika.cfg"
-hash = "ac1fe41db843a7f691bc94bfc33dbdee751994599c3f67c6fce6efaaa70e3b94"
+hash = "eb634c25398efee8c2c6034ab2c2adefda69dfa73691f2656779c59d6ce2bfb6"
 
 [[files]]
 file = "config/BiomeTweaker/output/biome/A_mod_doesn_t_support_extended_biome_IDs_--_report_to_REID (jeid_error_biome).json"
@@ -1994,7 +1994,7 @@ hash = "fb8bf078d5d78b845a715bc0f2dfcad57f2a8c51129a716be8f9c825a0f6dabb"
 
 [[files]]
 file = "config/BiomeTweaker/wildwood.cfg"
-hash = "7b4ef44fb6cae905d77db252e28981a493ef7e78f3b3b992620d3d94be9f8616"
+hash = "b24b7601ee0351a2ce50c5551306899b5d05753cd7dc1324df228fe0338cf159"
 
 [[files]]
 file = "config/ChickenChunks.cfg"
