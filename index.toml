@@ -5378,6 +5378,11 @@ hash = "e37d3e3dcfed2931cf83994ceeb29eb8022ce98eb2a7e78b9fd4ce5cd086ab0f"
 metafile = true
 
 [[files]]
+file = "mods/flare.pw.toml"
+hash = "f9cfd0e34043237b9c2d26eee1516901c57170430273b8a4246194d29bec2fc5"
+metafile = true
+
+[[files]]
 file = "mods/forgelin-continuous.pw.toml"
 hash = "115f3bcdb098f1e39561e2d22f3d0e1e0c9bb57ba5cea457ba9fb777a43fa7d6"
 metafile = true
