@@ -37,28 +37,28 @@ recipes.addShaped("Extra Cells ME Ore Dictionary Export Bus", <aeadditions:part.
         [<appliedenergistics2:material:29>,<ore:ingotDarkSteel>,<appliedenergistics2:material:29>]]);
 
 // 256k ME Fluid Storage Component
-recipes.remove(<aeadditions:storage.component:8>);
-recipes.addShaped("Extra Cells 256k ME Fluid Storage Component", <aeadditions:storage.component:8>,
+recipes.remove(<aeadditions:storage.component:4>);
+recipes.addShaped("Extra Cells 256k ME Fluid Storage Component", <aeadditions:storage.component:4>,
     [
         [<simplyjetpacks:metaitemmods:3>,<appliedenergistics2:material:57>,<simplyjetpacks:metaitemmods:3>],
         [<appliedenergistics2:material:57>,<appliedenergistics2:material:24>,<appliedenergistics2:material:57>], 
         [<simplyjetpacks:metaitemmods:3>,<appliedenergistics2:material:57>,<simplyjetpacks:metaitemmods:3>]]);
 
 // 1024k ME Fluid Storage Component
-recipes.remove(<aeadditions:storage.component:9>);
-recipes.addShaped("Extra Cells 1024k ME Fluid Storage Component", <aeadditions:storage.component:9>,
+recipes.remove(<aeadditions:storage.component:5>);
+recipes.addShaped("Extra Cells 1024k ME Fluid Storage Component", <aeadditions:storage.component:5>,
     [
-        [<simplyjetpacks:metaitemmods:3>,<aeadditions:storage.component:8>,<simplyjetpacks:metaitemmods:3>],
-        [<aeadditions:storage.component:8>,<appliedenergistics2:material:24>,<aeadditions:storage.component:8>], 
-        [<simplyjetpacks:metaitemmods:3>,<aeadditions:storage.component:8>,<simplyjetpacks:metaitemmods:3>]]);
+        [<simplyjetpacks:metaitemmods:3>,<aeadditions:storage.component:4>,<simplyjetpacks:metaitemmods:3>],
+        [<aeadditions:storage.component:4>,<appliedenergistics2:material:24>,<aeadditions:storage.component:4>], 
+        [<simplyjetpacks:metaitemmods:3>,<aeadditions:storage.component:4>,<simplyjetpacks:metaitemmods:3>]]);
 
 // 4096k ME Fluid Storage Component
-recipes.remove(<aeadditions:storage.component:10>);
-recipes.addShaped("Extra Cells 4096k ME Fluid Storage Component", <aeadditions:storage.component:10>,
+recipes.remove(<aeadditions:storage.component:6>);
+recipes.addShaped("Extra Cells 4096k ME Fluid Storage Component", <aeadditions:storage.component:6>,
     [
-        [<botania:manaresource:4>,<aeadditions:storage.component:9>,<botania:manaresource:4>],
-        [<aeadditions:storage.component:9>,<appliedenergistics2:material:24>,<aeadditions:storage.component:9>], 
-        [<botania:manaresource:4>,<aeadditions:storage.component:9>,<botania:manaresource:4>]]);
+        [<botania:manaresource:4>,<aeadditions:storage.component:5>,<botania:manaresource:4>],
+        [<aeadditions:storage.component:5>,<appliedenergistics2:material:24>,<aeadditions:storage.component:5>], 
+        [<botania:manaresource:4>,<aeadditions:storage.component:5>,<botania:manaresource:4>]]);
 
 // 4096k ME Storage Component
 recipes.remove(<aeadditions:storage.component:2>);

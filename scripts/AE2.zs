@@ -359,7 +359,6 @@ recipes.addShaped("Applied Energistics 16k ME Fluid Storage1", <appliedenergisti
         [<appliedenergistics2:material:55>,<appliedenergistics2:material:24>,<appliedenergistics2:material:55>], 
         [<ore:ingotPlatinum>,<appliedenergistics2:material:55>,<ore:ingotPlatinum>]]);
 
-recipes.addShapeless("Applied Energistics 16k ME Fluid Storage2", <appliedenergistics2:material:56>, [<aeadditions:storage.component:6>]);
 
 // 64k ME Fluid Storage Component
 recipes.remove(<appliedenergistics2:material:57>);
@@ -369,7 +368,6 @@ recipes.addShaped("Applied Energistics 64k ME Fluid Storage Component1", <applie
         [<appliedenergistics2:material:56>,<appliedenergistics2:material:24>,<appliedenergistics2:material:56>], 
         [<ore:ingotPlatinum>,<appliedenergistics2:material:56>,<ore:ingotPlatinum>]]);
 
-recipes.addShapeless("Applied Energistics 64k ME Fluid Storage Component2", <appliedenergistics2:material:57>, [<aeadditions:storage.component:7>]);
 
 // 1k ME Storage Component
 recipes.remove(<appliedenergistics2:material:35>);
