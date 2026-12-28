@@ -225,7 +225,19 @@ recipes.addShaped("Botania Mana Tablet", <botania:manatablet>.withTag({}),
         [<botania:livingrock>,<botania:rune:13>,<botania:livingrock>]]);
 
 // Mana Tesseract
+// The original channel recipe accepts any item, so JEI lists it in the uses of every item.
+// It is replaced by a hidden equivalent: Mana Tesseract + any item (not consumed) = channel bound to that item.
 recipes.removeByRecipeName("botanicadds:mana_tesseract_bind");
+recipes.addHiddenShapeless("Botania Mana Tesseract Channel", <botanicadds:mana_tesseract>,
+    [<botanicadds:mana_tesseract>.marked("tesseract"), <*>.marked("key").reuse()],
+    function(out, ins, cInfo) {
+        val key = ins.key;
+        var id = key.definition.id ~ ":" ~ key.damage;
+        if (key.hasTag) {
+            id = id ~ key.tag.asString();
+        }
+        return ins.tesseract.withAmount(1).updateTag({Channel: id.hashCode()});
+    }, null);
 
 // Manufactory Halo
 recipes.remove(<botania:autocraftinghalo>);

@@ -7029,7 +7029,7 @@ hash = "d52cd9b7d358002df8ab60529c9cbb0989231ac6a30fc4519a3413531ba52c47"
 
 [[files]]
 file = "scripts/Botania.zs"
-hash = "48e11f90805989c28665a93d2611885e3b3d670218ee353366ab384670c1798c"
+hash = "4784da2c970161b312313aee26e17a42167f8b51de9b69e9b9ce52fe3b014294"
 
 [[files]]
 file = "scripts/Centrifuge.zs"
